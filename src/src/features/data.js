@@ -1,0 +1,435 @@
+export const basicRequirements = [
+    'Co-operative must have been in existence for a minimum of 2 years',
+    'Co-operative must be duly registered and licensed to engage in lending activities',
+    'Co-operative must have existing bye-laws.',
+    'Co-operative must have records of minutes of last 1 AGM',
+    'Co-operative must have maintained an operative account for the last 1 year.',
+    'Co-operative must have a positive credit status in 2 independent bureaus'
+]
+
+
+export const documentRequired = [
+    'Certificate of Incorporation',
+    'Valid Operating License',
+    'Memorandum and Articles of Association',
+    'Notarized/Certified copies of the signatories Means of I.D',
+    'Documentation of Ownership/Shareholding Structure.',
+    'List of Directors/Senior Management Team.',
+    'List of (UBO) Ultimate Beneficial Owner(s) holding more than 5% shares',
+    'Notorised/Certified means of UBO (i.e Means of Identification)',
+    'AML/CFT Policy Document',
+    'Completed Sterling Bank AML/CFT Questionnaire (Attached)',
+    'Settlement Account Opening Letter',
+]
+
+export const otherRequirements = [
+    'Reviewed and executed agreement (three sealed hard copies)',
+    'Information Security Due Diligence Checklist (Attached)',
+    'Details/flow of the solution to utilize the API service',
+    'Complete the attached API Banking Indemnity form to commence',
+    'A letter stating that the company does not deal with Cryptocurrency merchants on the company letterhead.',
+]
+
+export const validateDocuments = [
+    'MEMART (Memorandum and Articles of Association)',
+    'Certificate of Registration',
+    'Business Resolution',
+    'SCUML Certificate',
+    'Valid Operating License',
+    'Notarized/Certified copies of the signatories Means of I.D',
+    'Documentation of Ownership/Shareholding Structure.',
+    'List of Directors/Senior Management Team',
+    'List of (UBO) Ultimate Beneficial Owner(s) holding more than 5% shares',
+    'Notorised/Certified means of UBO (i.e Means of Identification)',
+    'AML/CFT Policy Document',
+    'Completed Sterling Bank AML/CFT Questionnaire (Attached)',
+    'Settlement Account Opening Letter',
+]
+
+export const accountStates = [
+    {
+        title:'Active',
+        img:''
+    },
+    {
+        title:'Pending',
+        img:''
+    },
+    {
+        title:'Disabled',
+        img:''
+    },    
+]
+
+export const accountDetails = [
+    {
+        title:'Account number',
+        amount:'1234567890',
+        img:'../src/assets/hash.svg'
+    },
+    {
+        title:'Cumulative inflows',
+        amount:'10,000,000',
+        img:'../src/assets/moneyDown.svg'
+    },
+    {
+        title:'Phone number',
+        amount:'08026880239',
+        img:'../src/assets/hash.svg'
+    },
+    {
+        title:'Email Address',
+        amount:'Aduragbemiajibola@gmail.com',
+        img:'../src/assets/message.svg'
+    },    
+]
+
+
+export const primaryAccountDetails = [
+    {
+        title:'Account number',
+        amount:'0092838742',
+        img:'../src/assets/hash.svg'
+    },
+    {
+        title:'Account holder',
+        amount:'PiggyVest',
+        img:'../src/assets/account.svg'
+    },
+    {
+        title:'Account balance',
+        amount:'10,000,000',
+        img:'../src/assets/balance.svg'
+    },
+    {
+        title:'Email Address',
+        amount:'Aduragbemiajibola@gmail.com',
+        img:'../src/assets/message.svg'
+    },    
+]
+
+export const profileAccount = [
+    {
+        title: 'Name',
+        desc:'PiggyVest',
+        img: '../src/assets/profile.svg',
+    },
+    {
+        title: 'Email',
+        desc:'Piggvest@gmail.com',
+        img: '../src/assets/message.svg',
+    },
+    {
+        title: 'Creation date',
+        desc:'14/10/2023',
+        img: '../src/assets/calendar.svg',
+    }    
+]
+
+export const moreProfileDetails = [
+    {
+        title: 'Account name',
+        desc:'PiggyVest',
+        img: '../src/assets/profile.svg',
+    },
+    {
+        title: 'Account number',
+        desc:'0092838742',
+        img: '../src/assets/hash.svg',
+    },   
+]
+
+export const allRequests = [
+    {
+        name: 'PiggyVest',
+        email:'PiggyVest@gmail.com',
+        phone:'08135227805',
+        requestDate:'9/10/2023',
+        requestTime:'10:00AM',
+        approvalDate:'9/10/2023',
+        approvalTime:'10:00AM',
+        approvalStatus:-1,
+        rejectionReason:'Incomplete documents',
+        returnDate:'9/10/2023',
+        returnTime:'11:00PM',
+        adminApprovalStatus: 0,
+        status: 1,
+    },
+    {
+        name: 'PiggyVest',
+        email:'PiggyVest@gmail.com',
+        phone:'08135227805',
+        requestDate:'9/10/2023',
+        requestTime:'10:00AM',
+        approvalDate:'9/10/2023',
+        approvalTime:'10:00AM',
+        approvalStatus:-1,
+        rejectionReason:'Incomplete documents',
+        returnDate:'9/10/2023',
+        returnTime:'11:00PM',
+        adminApprovalStatus: 1,
+        status: 1,
+    },
+    {
+        name: 'PiggyVest',
+        email:'PiggyVest@gmail.com',
+        phone:'08135227805',
+        requestDate:'9/10/2023',
+        requestTime:'10:00AM',
+        approvalDate:'9/10/2023',
+        approvalTime:'10:00AM',
+        approvalStatus:1,
+        adminApprovalStatus: 1,
+        status: 1,
+    },
+    {
+        name: 'PiggyVest',
+        email:'PiggyVest@gmail.com',
+        phone:'08135227805',
+        requestDate:'9/10/2023',
+        requestTime:'10:00AM',
+        approvalDate:'9/10/2023',
+        approvalTime:'10:00AM',
+        approvalStatus:-1,
+        rejectionReason:'Incomplete documents',
+        returnDate:'9/10/2023',
+        returnTime:'11:00PM',
+        adminApprovalStatus: 0,
+        status: 2,
+    },{
+        name: 'PiggyVest',
+        email:'PiggyVest@gmail.com',
+        phone:'08135227805',
+        requestDate:'9/10/2023',
+        requestTime:'10:00AM',
+        approvalDate:'9/10/2023',
+        approvalTime:'10:00AM',
+        approvalStatus:0,
+        adminApprovalStatus: 0,
+        status: 1,
+    },
+    {
+        name: 'PiggyVest',
+        email:'PiggyVest@gmail.com',
+        phone:'08135227805',
+        requestDate:'9/10/2023',
+        requestTime:'10:00AM',
+        approvalDate:'9/10/2023',
+        approvalTime:'10:00AM',
+        approvalStatus:-1,
+        rejectionReason:'Incomplete documents',
+        returnDate:'9/10/2023',
+        returnTime:'11:00PM',
+        adminApprovalStatus: 1,
+        status: 1,
+    },
+    {
+        name: 'PiggyVest',
+        email:'PiggyVest@gmail.com',
+        phone:'08135227805',
+        requestDate:'9/10/2023',
+        requestTime:'10:00AM',
+        approvalDate:'9/10/2023',
+        approvalTime:'10:00AM',
+        approvalStatus:1,
+        adminApprovalStatus: 1,
+        status: 1,
+    },
+    {
+        name: 'PiggyVest',
+        email:'PiggyVest@gmail.com',
+        phone:'08135227805',
+        requestDate:'9/10/2023',
+        requestTime:'10:00AM',
+        approvalDate:'9/10/2023',
+        approvalTime:'10:00AM',
+        approvalStatus:1,
+        adminApprovalStatus: 0,
+        status: 2,
+    },{
+        name: 'PiggyVest',
+        email:'PiggyVest@gmail.com',
+        phone:'08135227805',
+        requestDate:'9/10/2023',
+        requestTime:'10:00AM',
+        approvalDate:'9/10/2023',
+        approvalTime:'10:00AM',
+        approvalStatus:0,
+        adminApprovalStatus: 0,
+        status: 1,
+    },
+    {
+        name: 'PiggyVest',
+        email:'PiggyVest@gmail.com',
+        phone:'08135227805',
+        requestDate:'9/10/2023',
+        requestTime:'10:00AM',
+        approvalDate:'9/10/2023',
+        approvalTime:'10:00AM',
+        approvalStatus:1,
+        adminApprovalStatus: 1,
+        status: 1,
+    },
+    {
+        name: 'PiggyVest',
+        email:'PiggyVest@gmail.com',
+        phone:'08135227805',
+        requestDate:'9/10/2023',
+        requestTime:'10:00AM',
+        approvalDate:'9/10/2023',
+        approvalTime:'10:00AM',
+        approvalStatus:-1,
+        rejectionReason:'Incomplete documents',
+        returnDate:'9/10/2023',
+        returnTime:'11:00PM',
+        adminApprovalStatus: 1,
+        status: 1,
+    },
+    {
+        name: 'PiggyVest',
+        email:'PiggyVest@gmail.com',
+        phone:'08135227805',
+        requestDate:'9/10/2023',
+        requestTime:'10:00AM',
+        approvalDate:'9/10/2023',
+        approvalTime:'10:00AM',
+        approvalStatus:1,
+        adminApprovalStatus: 0,
+        status: 2,
+    },
+    {
+        name: 'PiggyVest',
+        email:'PiggyVest@gmail.com',
+        phone:'08135227805',
+        requestDate:'9/10/2023',
+        requestTime:'10:00AM',
+        approvalDate:'9/10/2023',
+        approvalTime:'10:00AM',
+        approvalStatus:-1,
+        rejectionReason:'Incomplete documents',
+        returnDate:'9/10/2023',
+        returnTime:'11:00PM',
+        adminApprovalStatus: 1,
+        status: 1,
+    },
+    {
+        name: 'PiggyVest',
+        email:'PiggyVest@gmail.com',
+        phone:'08135227805',
+        requestDate:'9/10/2023',
+        requestTime:'10:00AM',
+        approvalDate:'9/10/2023',
+        approvalTime:'10:00AM',
+        approvalStatus:0,
+        adminApprovalStatus: 0,
+        status: 2,
+    },
+    {
+        name: 'PiggyVest',
+        email:'PiggyVest@gmail.com',
+        phone:'08135227805',
+        requestDate:'9/10/2023',
+        requestTime:'10:00AM',
+        approvalDate:'9/10/2023',
+        approvalTime:'10:00AM',
+        approvalStatus:-1,
+        rejectionReason:'Incomplete documents',
+        returnDate:'9/10/2023',
+        returnTime:'11:00PM',
+        adminApprovalStatus: 1,
+        status: 2,
+    },
+    {
+        name: 'PiggyVest',
+        email:'PiggyVest@gmail.com',
+        phone:'08135227805',
+        requestDate:'9/10/2023',
+        requestTime:'10:00AM',
+        approvalDate:'9/10/2023',
+        approvalTime:'10:00AM',
+        approvalStatus:1,
+        adminApprovalStatus: 1,
+        status: 1,
+    },
+    {
+        name: 'PiggyVest',
+        email:'PiggyVest@gmail.com',
+        phone:'08135227805',
+        requestDate:'9/10/2023',
+        requestTime:'10:00AM',
+        approvalDate:'9/10/2023',
+        approvalTime:'10:00AM',
+        approvalStatus:1,
+        adminApprovalStatus: 0,
+        status: 2,
+    },
+    {
+        name: 'PiggyVest',
+        email:'PiggyVest@gmail.com',
+        phone:'08135227805',
+        requestDate:'9/10/2023',
+        requestTime:'10:00AM',
+        approvalDate:'9/10/2023',
+        approvalTime:'10:00AM',
+        approvalStatus:0,
+        adminApprovalStatus: 1,
+        status: 1,
+    },
+    {
+        name: 'PiggyVest',
+        email:'PiggyVest@gmail.com',
+        phone:'08135227805',
+        requestDate:'9/10/2023',
+        requestTime:'10:00AM',
+        approvalDate:'9/10/2023',
+        approvalTime:'10:00AM',
+        approvalStatus:1,
+        adminApprovalStatus: 0,
+        status: 2,
+    },
+    {
+        name: 'PiggyVest',
+        email:'PiggyVest@gmail.com',
+        phone:'08135227805',
+        requestDate:'9/10/2023',
+        requestTime:'10:00AM',
+        approvalDate:'9/10/2023',
+        approvalTime:'10:00AM',
+        approvalStatus:1,
+        adminApprovalStatus: 1,
+        status: 1,
+    },
+    {
+        name: 'PiggyVest',
+        email:'PiggyVest@gmail.com',
+        phone:'08135227805',
+        requestDate:'9/10/2023',
+        requestTime:'10:00AM',
+        approvalDate:'9/10/2023',
+        approvalTime:'10:00AM',
+        approvalStatus:-1,
+        rejectionReason:'Incomplete documents',
+        returnDate:'9/10/2023',
+        returnTime:'11:00PM',
+        adminApprovalStatus: 1,
+        status: 1,
+    },
+    {
+        name: 'PiggyVest',
+        email:'PiggyVest@gmail.com',
+        phone:'08135227805',
+        requestDate:'9/10/2023',
+        requestTime:'10:00AM',
+        approvalDate:'9/10/2023',
+        approvalTime:'10:00AM',
+        approvalStatus:0,
+        adminApprovalStatus: 0,
+        status: 1,
+    }, 
+]
+
+export const treatingStages = [
+    'Corporate information',
+    'Uploaded documents',
+    'Assigned prefix'
+]

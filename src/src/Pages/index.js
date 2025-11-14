@@ -1,0 +1,16 @@
+import Otp from './auth/Otp'
+import Login from './auth/Login'
+import Dashboard from './dashboard/Dashboard'
+import Partners from './partners/Partners'
+import PartnerDetails from './partners/PartnerDetails'
+import PartnerAccGenDetail from './partners/PartnerAccGenDetail'
+import Logs from './logs/Logs'
+import Admins from './admins/Admins'
+import Returned from './returned/Returned'
+import ViewReturned from './returned/ViewReturned'
+import Pending from './pending/Pending'
+import TreatRequest from './pending/TreatRequest'
+import Approvals from './approvals/Approvals'
+import ViewRequest from './approvals/ViewRequest'
+
+export {Login, Otp, Dashboard, Partners, Logs, Admins, Returned, ViewReturned, Pending, Approvals, PartnerDetails, PartnerAccGenDetail, TreatRequest, ViewRequest}
